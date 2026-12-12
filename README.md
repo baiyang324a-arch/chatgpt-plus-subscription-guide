@@ -1,6 +1,6 @@
 # ChatGPT Plus 国内开通教程：付款失败先别急着换卡
 
-> 本页最新更新时间：2026.12.10。模型与套餐信息核对于 2026 年 12 月 10 日，官方规则以 OpenAI、Anthropic、Google 帮助中心为准。
+> 本页最新更新时间：2026.12.12。模型与套餐信息核对于 2026 年 12 月 12 日，官方规则以 OpenAI、Anthropic、Google 帮助中心为准。
 
 国内开 Plus，十个人有八个卡在付款那一步。卡里有钱、卡也能刷外币，点下去就是一句 `Your card has been declined`。
 
@@ -8,11 +8,11 @@
 
 > 先说清：本站是第三方代充服务，和 OpenAI、Anthropic、Google 没有隶属关系。
 
-## 〇、GPT-6.2 出来了，要单独买吗
+## 〇、GPT-6.3 Astra 出来了，要单独买吗
 
-不用。没有单独卖的「GPT-6.2 会员」，你能订的还是 ChatGPT Plus 或 Pro。2026 年 11 月 17 日 OpenAI 发布 GPT-6.2 Astra 和 GPT-6.2 Sol，目前先在 ChatGPT Work 和 Codex 桌面端的模型菜单里预览；普通聊天里 Plus/Pro 账号看到的是 GPT-6（推理档位 Medium/High 由 GPT-6 Sol 处理，Pro 多一档 Extra High）。所以搜「GPT-6.2 充值」的人，要解决的还是同一个问题：怎么把 Plus 或 Pro 开到自己号上。下面就是办法。
+不用。没有单独卖的「GPT-6.3 会员」，你能订的还是 ChatGPT Plus 或 Pro。2026 年 12 月 11 日 OpenAI 发布 GPT-6.3 Astra，Plus、Pro、Business 的用量为 GPT-6.2 Astra 的 3 倍，额度重置会在 12 月 12 日中午前刷满。免费版不可用，Plus 起可用；API 价格不变。所以搜「GPT-6.3 充值」的人，要解决的还是同一个问题：怎么把 Plus 或 Pro 开到自己号上。下面就是办法。
 
-（出处：OpenAI GPT-6.2 发布说明、ChatGPT 模型与套餐说明，2026-12-10 核对。）
+（出处：OpenAI GPT-6.3 Astra 发布说明、ChatGPT 模型与套餐说明，2026-12-12 核对。）
 
 ## 一、先选路：三种开通方式对比
 
